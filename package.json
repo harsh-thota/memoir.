@@ -16,6 +16,11 @@
       {
         "command": "memoir.helloWorld",
         "title": "Hello World"
+      },
+      {
+        "command": "memoir.optionTest",
+        "title": "Option Test",
+        "category": "memoir"
       }
     ]
   },
